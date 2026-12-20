@@ -1,0 +1,14 @@
+../Src/main.c:58:5:main	3
+../Src/main.c:112:6:DHT_init	1
+../Src/main.c:123:6:THimal_alterNate	1
+../Src/main.c:132:6:wait_init	2
+../Src/main.c:146:6:Thimah	1
+../Src/main.c:159:6:TIMot3_capture	1
+../Src/main.c:177:5:wait_capture	5
+../Src/main.c:212:5:Sensor_Readme	3
+../Src/main.c:234:6:uart1_tx_init	1
+../Src/main.c:252:6:uart1_write	2
+../Src/main.c:258:6:uart1_print	2
+../Src/main.c:267:13:uart_set_baudrate	1
+../Src/main.c:272:17:compute_uart_bd	1
+../Src/main.c:277:6:stringo	2
