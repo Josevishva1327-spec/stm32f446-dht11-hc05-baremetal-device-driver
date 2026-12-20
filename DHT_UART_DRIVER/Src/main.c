@@ -289,7 +289,7 @@ void stringo(uint8_t x,uint8_t y,char buff1[])
     }
 
    buff1[2]= '.';
-   buff1[4]= '0';
+   buff1[4]= '\0';
     buff1[3]=48+y;
 
 
